@@ -1,0 +1,16 @@
+# Vivado generated folders
+**/*.cache/
+**/*.hw/
+**/*.runs/
+**/*.sim/
+**/*.Xil/
+**/*.ip_user_files/
+
+# Vivado generated files
+*.jou
+*.log
+*.pb
+*.dcp
+*.wdb
+*.bit
+*.bin
