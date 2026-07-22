@@ -1,0 +1,10 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/charan Holla/VIVADO/project_4/project_4.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+C:/Users/charan Holla/VIVADO/project_4/project_4.srcs/sim_1/new/clk_toggle_tb.v,1782485641,verilog,,,,clk_toggle_tb,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/charan Holla/VIVADO/project_4/project_4.srcs/sim_1/new/toggle_both_tb.v,1782489913,verilog,,,,toggle_both_tb,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/charan Holla/VIVADO/project_4/project_4.srcs/sim_1/new/toggle_tb.v,1782473499,verilog,,,,toggle_tb,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/charan Holla/VIVADO/project_4/project_4.srcs/sources_1/new/clk_toggle.v,1782485539,verilog,,C:/Users/charan Holla/VIVADO/project_4/project_4.srcs/sources_1/new/toggle_both.v,,clk_toggle,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/charan Holla/VIVADO/project_4/project_4.srcs/sources_1/new/toggle_both.v,1782490014,verilog,,C:/Users/charan Holla/VIVADO/project_4/project_4.srcs/sim_1/new/toggle_both_tb.v,,dff;mux2x1;toggle_both,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,

@@ -1,0 +1,13 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/charan Holla/VIVADO/project_2/project_2.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sim_1/new/four_bit_add_sub_tb.v,1782403721,verilog,,,,four_bit_add_sub_tb,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sim_1/new/four_bit_adder_tb.v,1782386937,verilog,,,,four_bit_adder_tb,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sim_1/new/full_adder_tb.v,1782382463,verilog,,,,full_adder_tb,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sources_1/new/four_bit_add_sub.v,1782402832,verilog,,C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sources_1/new/full_adder.v,,four_bit_add_sub,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sources_1/new/four_bit_adder.v,1782386542,verilog,,C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sources_1/new/full_adder.v,,four_bit_adder,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sources_1/new/full_adder.v,1782381823,verilog,,C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sources_1/new/half_adder.v,,full_adder,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sources_1/new/half_adder.v,1782380389,verilog,,C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sim_1/new/four_bit_add_sub_tb.v,,half_adder,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sources_1/new/half_addr_tb.v,1782381111,verilog,,,,half_addr_tb,,,../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,

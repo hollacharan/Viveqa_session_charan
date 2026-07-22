@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../../flip_flop.srcs/sources_1/new/d_ff_mode.v" \
+"../../../../flip_flop.srcs/sources_1/new/modes_ff.v" \
+"../../../../flip_flop.srcs/sim_1/new/modes_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

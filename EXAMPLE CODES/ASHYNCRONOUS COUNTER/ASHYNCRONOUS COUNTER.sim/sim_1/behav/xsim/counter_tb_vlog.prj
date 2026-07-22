@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../../ASHYNCRONOUS COUNTER.srcs/sources_1/new/asyn_count_tff.v" \
+"../../../../ASHYNCRONOUS COUNTER.srcs/sources_1/new/counter.v" \
+"../../../../ASHYNCRONOUS COUNTER.srcs/sim_1/new/counter_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
