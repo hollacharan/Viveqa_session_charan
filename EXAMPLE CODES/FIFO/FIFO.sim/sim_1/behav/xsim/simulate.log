@@ -1,0 +1,55 @@
+Time resolution is 1 ps
+Time=0 rst=1 wr_en=0 rd_en=0 wr_data=  0 rd_data=  x wr_ptr= x rd_ptr= x full=x empty=x
+Time=5000 rst=1 wr_en=0 rd_en=0 wr_data=  0 rd_data=  0 wr_ptr= 0 rd_ptr= 0 full=0 empty=1
+Time=20000 rst=0 wr_en=1 rd_en=0 wr_data=  1 rd_data=  0 wr_ptr= 0 rd_ptr= 0 full=0 empty=1
+Time=25000 rst=0 wr_en=1 rd_en=0 wr_data=  1 rd_data=  0 wr_ptr= 1 rd_ptr= 0 full=0 empty=0
+Time=30000 rst=0 wr_en=1 rd_en=0 wr_data=  2 rd_data=  0 wr_ptr= 1 rd_ptr= 0 full=0 empty=0
+Time=35000 rst=0 wr_en=1 rd_en=0 wr_data=  2 rd_data=  0 wr_ptr= 2 rd_ptr= 0 full=0 empty=0
+Time=40000 rst=0 wr_en=1 rd_en=0 wr_data=  3 rd_data=  0 wr_ptr= 2 rd_ptr= 0 full=0 empty=0
+Time=45000 rst=0 wr_en=1 rd_en=0 wr_data=  3 rd_data=  0 wr_ptr= 3 rd_ptr= 0 full=0 empty=0
+Time=50000 rst=0 wr_en=1 rd_en=0 wr_data=  4 rd_data=  0 wr_ptr= 3 rd_ptr= 0 full=0 empty=0
+Time=55000 rst=0 wr_en=1 rd_en=0 wr_data=  4 rd_data=  0 wr_ptr= 4 rd_ptr= 0 full=0 empty=0
+Time=60000 rst=0 wr_en=1 rd_en=0 wr_data=  5 rd_data=  0 wr_ptr= 4 rd_ptr= 0 full=0 empty=0
+Time=65000 rst=0 wr_en=1 rd_en=0 wr_data=  5 rd_data=  0 wr_ptr= 5 rd_ptr= 0 full=0 empty=0
+Time=70000 rst=0 wr_en=1 rd_en=0 wr_data=  6 rd_data=  0 wr_ptr= 5 rd_ptr= 0 full=0 empty=0
+Time=75000 rst=0 wr_en=1 rd_en=0 wr_data=  6 rd_data=  0 wr_ptr= 6 rd_ptr= 0 full=0 empty=0
+Time=80000 rst=0 wr_en=1 rd_en=0 wr_data=  7 rd_data=  0 wr_ptr= 6 rd_ptr= 0 full=0 empty=0
+Time=85000 rst=0 wr_en=1 rd_en=0 wr_data=  7 rd_data=  0 wr_ptr= 7 rd_ptr= 0 full=0 empty=0
+Time=90000 rst=0 wr_en=1 rd_en=0 wr_data=  8 rd_data=  0 wr_ptr= 7 rd_ptr= 0 full=0 empty=0
+Time=95000 rst=0 wr_en=1 rd_en=0 wr_data=  8 rd_data=  0 wr_ptr= 8 rd_ptr= 0 full=0 empty=0
+Time=100000 rst=0 wr_en=1 rd_en=0 wr_data=  9 rd_data=  0 wr_ptr= 8 rd_ptr= 0 full=0 empty=0
+Time=105000 rst=0 wr_en=1 rd_en=0 wr_data=  9 rd_data=  0 wr_ptr= 9 rd_ptr= 0 full=0 empty=0
+Time=110000 rst=0 wr_en=1 rd_en=0 wr_data= 10 rd_data=  0 wr_ptr= 9 rd_ptr= 0 full=0 empty=0
+Time=115000 rst=0 wr_en=1 rd_en=0 wr_data= 10 rd_data=  0 wr_ptr=10 rd_ptr= 0 full=0 empty=0
+Time=120000 rst=0 wr_en=1 rd_en=0 wr_data= 11 rd_data=  0 wr_ptr=10 rd_ptr= 0 full=0 empty=0
+Time=125000 rst=0 wr_en=1 rd_en=0 wr_data= 11 rd_data=  0 wr_ptr=11 rd_ptr= 0 full=0 empty=0
+Time=130000 rst=0 wr_en=1 rd_en=0 wr_data= 12 rd_data=  0 wr_ptr=11 rd_ptr= 0 full=0 empty=0
+Time=135000 rst=0 wr_en=1 rd_en=0 wr_data= 12 rd_data=  0 wr_ptr=12 rd_ptr= 0 full=0 empty=0
+Time=140000 rst=0 wr_en=1 rd_en=0 wr_data= 13 rd_data=  0 wr_ptr=12 rd_ptr= 0 full=0 empty=0
+Time=145000 rst=0 wr_en=1 rd_en=0 wr_data= 13 rd_data=  0 wr_ptr=13 rd_ptr= 0 full=0 empty=0
+Time=150000 rst=0 wr_en=1 rd_en=0 wr_data= 14 rd_data=  0 wr_ptr=13 rd_ptr= 0 full=0 empty=0
+Time=155000 rst=0 wr_en=1 rd_en=0 wr_data= 14 rd_data=  0 wr_ptr=14 rd_ptr= 0 full=0 empty=0
+Time=160000 rst=0 wr_en=1 rd_en=0 wr_data= 15 rd_data=  0 wr_ptr=14 rd_ptr= 0 full=0 empty=0
+Time=165000 rst=0 wr_en=1 rd_en=0 wr_data= 15 rd_data=  0 wr_ptr=15 rd_ptr= 0 full=0 empty=0
+Time=170000 rst=0 wr_en=1 rd_en=0 wr_data= 16 rd_data=  0 wr_ptr=15 rd_ptr= 0 full=0 empty=0
+Time=175000 rst=0 wr_en=1 rd_en=0 wr_data= 16 rd_data=  0 wr_ptr=16 rd_ptr= 0 full=1 empty=0
+Time=180000 rst=0 wr_en=0 rd_en=0 wr_data= 16 rd_data=  0 wr_ptr=16 rd_ptr= 0 full=1 empty=0
+Time=200000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data=  0 wr_ptr=16 rd_ptr= 0 full=1 empty=0
+Time=205000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data=  1 wr_ptr=16 rd_ptr= 1 full=0 empty=0
+Time=215000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data=  2 wr_ptr=16 rd_ptr= 2 full=0 empty=0
+Time=225000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data=  3 wr_ptr=16 rd_ptr= 3 full=0 empty=0
+Time=235000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data=  4 wr_ptr=16 rd_ptr= 4 full=0 empty=0
+Time=245000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data=  5 wr_ptr=16 rd_ptr= 5 full=0 empty=0
+Time=255000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data=  6 wr_ptr=16 rd_ptr= 6 full=0 empty=0
+Time=265000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data=  7 wr_ptr=16 rd_ptr= 7 full=0 empty=0
+Time=275000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data=  8 wr_ptr=16 rd_ptr= 8 full=0 empty=0
+Time=285000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data=  9 wr_ptr=16 rd_ptr= 9 full=0 empty=0
+Time=295000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data= 10 wr_ptr=16 rd_ptr=10 full=0 empty=0
+Time=305000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data= 11 wr_ptr=16 rd_ptr=11 full=0 empty=0
+Time=315000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data= 12 wr_ptr=16 rd_ptr=12 full=0 empty=0
+Time=325000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data= 13 wr_ptr=16 rd_ptr=13 full=0 empty=0
+Time=335000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data= 14 wr_ptr=16 rd_ptr=14 full=0 empty=0
+Time=345000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data= 15 wr_ptr=16 rd_ptr=15 full=0 empty=0
+Time=355000 rst=0 wr_en=0 rd_en=1 wr_data= 16 rd_data= 16 wr_ptr=16 rd_ptr=16 full=0 empty=1
+Time=360000 rst=0 wr_en=0 rd_en=0 wr_data= 16 rd_data= 16 wr_ptr=16 rd_ptr=16 full=0 empty=1
+$finish called at time : 380 ns : File "C:/Users/charan Holla/VIVADO/FIFO/FIFO.srcs/sim_1/new/fifo_tb.v" Line 136

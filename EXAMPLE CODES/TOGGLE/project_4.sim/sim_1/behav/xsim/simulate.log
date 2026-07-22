@@ -1,0 +1,23 @@
+Time resolution is 1 ps
+Time=0  clk=0  pulse=0  q=0
+Time=5000  clk=1  pulse=0  q=1
+Time=10000  clk=0  pulse=1  q=1
+Time=15000  clk=1  pulse=1  q=0
+Time=20000  clk=0  pulse=1  q=0
+Time=25000  clk=1  pulse=1  q=1
+Time=30000  clk=0  pulse=1  q=1
+Time=35000  clk=1  pulse=1  q=0
+Time=40000  clk=0  pulse=1  q=0
+Time=45000  clk=1  pulse=1  q=1
+Time=50000  clk=0  pulse=0  q=1
+Time=55000  clk=1  pulse=0  q=0
+Time=60000  clk=0  pulse=1  q=0
+Time=65000  clk=1  pulse=0  q=1
+Time=70000  clk=0  pulse=0  q=1
+Time=75000  clk=1  pulse=0  q=0
+Time=80000  clk=0  pulse=0  q=0
+Time=85000  clk=1  pulse=1  q=1
+Time=90000  clk=0  pulse=1  q=1
+Time=95000  clk=1  pulse=1  q=0
+Time=100000  clk=0  pulse=1  q=0
+$finish called at time : 105 ns : File "C:/Users/charan Holla/VIVADO/project_4/project_4.srcs/sim_1/new/toggle_both_tb.v" Line 78

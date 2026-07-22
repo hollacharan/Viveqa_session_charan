@@ -14,3 +14,43 @@
 *.wdb
 *.bit
 *.bin
+
+
+
+
+# Vivado generated folders
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+.Xil/
+
+# Vivado generated files
+*.jou
+*.log
+*.pb
+*.dcp
+*.wdb
+*.bit
+*.bin
+
+
+
+
+# Ignore Vivado generated folders anywhere
+**/*.runs/
+**/*.cache/
+**/*.hw/
+**/*.sim/
+**/*.ip_user_files/
+**/.Xil/
+
+# Ignore Vivado generated files
+*.jou
+*.log
+*.pb
+*.dcp
+*.wdb
+*.bit
+*.bin

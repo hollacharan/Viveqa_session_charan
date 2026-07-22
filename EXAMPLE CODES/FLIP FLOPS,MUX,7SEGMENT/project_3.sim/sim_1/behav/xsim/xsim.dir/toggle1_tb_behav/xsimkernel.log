@@ -1,0 +1,4 @@
+Running: xsim.dir/toggle1_tb_behav/xsimk.exe -simmode gui -wdb toggle1_tb_behav.wdb -simrunnum 0 -socket 58157
+Design successfully loaded
+Design Loading Memory Usage: 11076 KB (Peak: 11076 KB)
+Design Loading CPU Usage: 77 ms

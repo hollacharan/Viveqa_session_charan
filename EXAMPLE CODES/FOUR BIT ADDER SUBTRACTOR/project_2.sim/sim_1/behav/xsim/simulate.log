@@ -1,0 +1,514 @@
+Time resolution is 1 ps
+time=0 sum of a= 0 & b= 0 and carry 0 is  0 and carry is 0
+time=1000 sum of a= 0 & b= 1 and carry 0 is  1 and carry is 0
+time=2000 sum of a= 0 & b= 2 and carry 0 is  2 and carry is 0
+time=3000 sum of a= 0 & b= 3 and carry 0 is  3 and carry is 0
+time=4000 sum of a= 0 & b= 4 and carry 0 is  4 and carry is 0
+time=5000 sum of a= 0 & b= 5 and carry 0 is  5 and carry is 0
+time=6000 sum of a= 0 & b= 6 and carry 0 is  6 and carry is 0
+time=7000 sum of a= 0 & b= 7 and carry 0 is  7 and carry is 0
+time=8000 sum of a= 0 & b= 8 and carry 0 is  8 and carry is 0
+time=9000 sum of a= 0 & b= 9 and carry 0 is  9 and carry is 0
+time=10000 sum of a= 0 & b=10 and carry 0 is 10 and carry is 0
+time=11000 sum of a= 0 & b=11 and carry 0 is 11 and carry is 0
+time=12000 sum of a= 0 & b=12 and carry 0 is 12 and carry is 0
+time=13000 sum of a= 0 & b=13 and carry 0 is 13 and carry is 0
+time=14000 sum of a= 0 & b=14 and carry 0 is 14 and carry is 0
+time=15000 sum of a= 0 & b=15 and carry 0 is 15 and carry is 0
+time=16000 sum of a= 1 & b= 0 and carry 0 is  1 and carry is 0
+time=17000 sum of a= 1 & b= 1 and carry 0 is  2 and carry is 0
+time=18000 sum of a= 1 & b= 2 and carry 0 is  3 and carry is 0
+time=19000 sum of a= 1 & b= 3 and carry 0 is  4 and carry is 0
+time=20000 sum of a= 1 & b= 4 and carry 0 is  5 and carry is 0
+time=21000 sum of a= 1 & b= 5 and carry 0 is  6 and carry is 0
+time=22000 sum of a= 1 & b= 6 and carry 0 is  7 and carry is 0
+time=23000 sum of a= 1 & b= 7 and carry 0 is  8 and carry is 0
+time=24000 sum of a= 1 & b= 8 and carry 0 is  9 and carry is 0
+time=25000 sum of a= 1 & b= 9 and carry 0 is 10 and carry is 0
+time=26000 sum of a= 1 & b=10 and carry 0 is 11 and carry is 0
+time=27000 sum of a= 1 & b=11 and carry 0 is 12 and carry is 0
+time=28000 sum of a= 1 & b=12 and carry 0 is 13 and carry is 0
+time=29000 sum of a= 1 & b=13 and carry 0 is 14 and carry is 0
+time=30000 sum of a= 1 & b=14 and carry 0 is 15 and carry is 0
+time=31000 sum of a= 1 & b=15 and carry 0 is  0 and carry is 1
+time=32000 sum of a= 2 & b= 0 and carry 0 is  2 and carry is 0
+time=33000 sum of a= 2 & b= 1 and carry 0 is  3 and carry is 0
+time=34000 sum of a= 2 & b= 2 and carry 0 is  4 and carry is 0
+time=35000 sum of a= 2 & b= 3 and carry 0 is  5 and carry is 0
+time=36000 sum of a= 2 & b= 4 and carry 0 is  6 and carry is 0
+time=37000 sum of a= 2 & b= 5 and carry 0 is  7 and carry is 0
+time=38000 sum of a= 2 & b= 6 and carry 0 is  8 and carry is 0
+time=39000 sum of a= 2 & b= 7 and carry 0 is  9 and carry is 0
+time=40000 sum of a= 2 & b= 8 and carry 0 is 10 and carry is 0
+time=41000 sum of a= 2 & b= 9 and carry 0 is 11 and carry is 0
+time=42000 sum of a= 2 & b=10 and carry 0 is 12 and carry is 0
+time=43000 sum of a= 2 & b=11 and carry 0 is 13 and carry is 0
+time=44000 sum of a= 2 & b=12 and carry 0 is 14 and carry is 0
+time=45000 sum of a= 2 & b=13 and carry 0 is 15 and carry is 0
+time=46000 sum of a= 2 & b=14 and carry 0 is  0 and carry is 1
+time=47000 sum of a= 2 & b=15 and carry 0 is  1 and carry is 1
+time=48000 sum of a= 3 & b= 0 and carry 0 is  3 and carry is 0
+time=49000 sum of a= 3 & b= 1 and carry 0 is  4 and carry is 0
+time=50000 sum of a= 3 & b= 2 and carry 0 is  5 and carry is 0
+time=51000 sum of a= 3 & b= 3 and carry 0 is  6 and carry is 0
+time=52000 sum of a= 3 & b= 4 and carry 0 is  7 and carry is 0
+time=53000 sum of a= 3 & b= 5 and carry 0 is  8 and carry is 0
+time=54000 sum of a= 3 & b= 6 and carry 0 is  9 and carry is 0
+time=55000 sum of a= 3 & b= 7 and carry 0 is 10 and carry is 0
+time=56000 sum of a= 3 & b= 8 and carry 0 is 11 and carry is 0
+time=57000 sum of a= 3 & b= 9 and carry 0 is 12 and carry is 0
+time=58000 sum of a= 3 & b=10 and carry 0 is 13 and carry is 0
+time=59000 sum of a= 3 & b=11 and carry 0 is 14 and carry is 0
+time=60000 sum of a= 3 & b=12 and carry 0 is 15 and carry is 0
+time=61000 sum of a= 3 & b=13 and carry 0 is  0 and carry is 1
+time=62000 sum of a= 3 & b=14 and carry 0 is  1 and carry is 1
+time=63000 sum of a= 3 & b=15 and carry 0 is  2 and carry is 1
+time=64000 sum of a= 4 & b= 0 and carry 0 is  4 and carry is 0
+time=65000 sum of a= 4 & b= 1 and carry 0 is  5 and carry is 0
+time=66000 sum of a= 4 & b= 2 and carry 0 is  6 and carry is 0
+time=67000 sum of a= 4 & b= 3 and carry 0 is  7 and carry is 0
+time=68000 sum of a= 4 & b= 4 and carry 0 is  8 and carry is 0
+time=69000 sum of a= 4 & b= 5 and carry 0 is  9 and carry is 0
+time=70000 sum of a= 4 & b= 6 and carry 0 is 10 and carry is 0
+time=71000 sum of a= 4 & b= 7 and carry 0 is 11 and carry is 0
+time=72000 sum of a= 4 & b= 8 and carry 0 is 12 and carry is 0
+time=73000 sum of a= 4 & b= 9 and carry 0 is 13 and carry is 0
+time=74000 sum of a= 4 & b=10 and carry 0 is 14 and carry is 0
+time=75000 sum of a= 4 & b=11 and carry 0 is 15 and carry is 0
+time=76000 sum of a= 4 & b=12 and carry 0 is  0 and carry is 1
+time=77000 sum of a= 4 & b=13 and carry 0 is  1 and carry is 1
+time=78000 sum of a= 4 & b=14 and carry 0 is  2 and carry is 1
+time=79000 sum of a= 4 & b=15 and carry 0 is  3 and carry is 1
+time=80000 sum of a= 5 & b= 0 and carry 0 is  5 and carry is 0
+time=81000 sum of a= 5 & b= 1 and carry 0 is  6 and carry is 0
+time=82000 sum of a= 5 & b= 2 and carry 0 is  7 and carry is 0
+time=83000 sum of a= 5 & b= 3 and carry 0 is  8 and carry is 0
+time=84000 sum of a= 5 & b= 4 and carry 0 is  9 and carry is 0
+time=85000 sum of a= 5 & b= 5 and carry 0 is 10 and carry is 0
+time=86000 sum of a= 5 & b= 6 and carry 0 is 11 and carry is 0
+time=87000 sum of a= 5 & b= 7 and carry 0 is 12 and carry is 0
+time=88000 sum of a= 5 & b= 8 and carry 0 is 13 and carry is 0
+time=89000 sum of a= 5 & b= 9 and carry 0 is 14 and carry is 0
+time=90000 sum of a= 5 & b=10 and carry 0 is 15 and carry is 0
+time=91000 sum of a= 5 & b=11 and carry 0 is  0 and carry is 1
+time=92000 sum of a= 5 & b=12 and carry 0 is  1 and carry is 1
+time=93000 sum of a= 5 & b=13 and carry 0 is  2 and carry is 1
+time=94000 sum of a= 5 & b=14 and carry 0 is  3 and carry is 1
+time=95000 sum of a= 5 & b=15 and carry 0 is  4 and carry is 1
+time=96000 sum of a= 6 & b= 0 and carry 0 is  6 and carry is 0
+time=97000 sum of a= 6 & b= 1 and carry 0 is  7 and carry is 0
+time=98000 sum of a= 6 & b= 2 and carry 0 is  8 and carry is 0
+time=99000 sum of a= 6 & b= 3 and carry 0 is  9 and carry is 0
+time=100000 sum of a= 6 & b= 4 and carry 0 is 10 and carry is 0
+time=101000 sum of a= 6 & b= 5 and carry 0 is 11 and carry is 0
+time=102000 sum of a= 6 & b= 6 and carry 0 is 12 and carry is 0
+time=103000 sum of a= 6 & b= 7 and carry 0 is 13 and carry is 0
+time=104000 sum of a= 6 & b= 8 and carry 0 is 14 and carry is 0
+time=105000 sum of a= 6 & b= 9 and carry 0 is 15 and carry is 0
+time=106000 sum of a= 6 & b=10 and carry 0 is  0 and carry is 1
+time=107000 sum of a= 6 & b=11 and carry 0 is  1 and carry is 1
+time=108000 sum of a= 6 & b=12 and carry 0 is  2 and carry is 1
+time=109000 sum of a= 6 & b=13 and carry 0 is  3 and carry is 1
+time=110000 sum of a= 6 & b=14 and carry 0 is  4 and carry is 1
+time=111000 sum of a= 6 & b=15 and carry 0 is  5 and carry is 1
+time=112000 sum of a= 7 & b= 0 and carry 0 is  7 and carry is 0
+time=113000 sum of a= 7 & b= 1 and carry 0 is  8 and carry is 0
+time=114000 sum of a= 7 & b= 2 and carry 0 is  9 and carry is 0
+time=115000 sum of a= 7 & b= 3 and carry 0 is 10 and carry is 0
+time=116000 sum of a= 7 & b= 4 and carry 0 is 11 and carry is 0
+time=117000 sum of a= 7 & b= 5 and carry 0 is 12 and carry is 0
+time=118000 sum of a= 7 & b= 6 and carry 0 is 13 and carry is 0
+time=119000 sum of a= 7 & b= 7 and carry 0 is 14 and carry is 0
+time=120000 sum of a= 7 & b= 8 and carry 0 is 15 and carry is 0
+time=121000 sum of a= 7 & b= 9 and carry 0 is  0 and carry is 1
+time=122000 sum of a= 7 & b=10 and carry 0 is  1 and carry is 1
+time=123000 sum of a= 7 & b=11 and carry 0 is  2 and carry is 1
+time=124000 sum of a= 7 & b=12 and carry 0 is  3 and carry is 1
+time=125000 sum of a= 7 & b=13 and carry 0 is  4 and carry is 1
+time=126000 sum of a= 7 & b=14 and carry 0 is  5 and carry is 1
+time=127000 sum of a= 7 & b=15 and carry 0 is  6 and carry is 1
+time=128000 sum of a= 8 & b= 0 and carry 0 is  8 and carry is 0
+time=129000 sum of a= 8 & b= 1 and carry 0 is  9 and carry is 0
+time=130000 sum of a= 8 & b= 2 and carry 0 is 10 and carry is 0
+time=131000 sum of a= 8 & b= 3 and carry 0 is 11 and carry is 0
+time=132000 sum of a= 8 & b= 4 and carry 0 is 12 and carry is 0
+time=133000 sum of a= 8 & b= 5 and carry 0 is 13 and carry is 0
+time=134000 sum of a= 8 & b= 6 and carry 0 is 14 and carry is 0
+time=135000 sum of a= 8 & b= 7 and carry 0 is 15 and carry is 0
+time=136000 sum of a= 8 & b= 8 and carry 0 is  0 and carry is 1
+time=137000 sum of a= 8 & b= 9 and carry 0 is  1 and carry is 1
+time=138000 sum of a= 8 & b=10 and carry 0 is  2 and carry is 1
+time=139000 sum of a= 8 & b=11 and carry 0 is  3 and carry is 1
+time=140000 sum of a= 8 & b=12 and carry 0 is  4 and carry is 1
+time=141000 sum of a= 8 & b=13 and carry 0 is  5 and carry is 1
+time=142000 sum of a= 8 & b=14 and carry 0 is  6 and carry is 1
+time=143000 sum of a= 8 & b=15 and carry 0 is  7 and carry is 1
+time=144000 sum of a= 9 & b= 0 and carry 0 is  9 and carry is 0
+time=145000 sum of a= 9 & b= 1 and carry 0 is 10 and carry is 0
+time=146000 sum of a= 9 & b= 2 and carry 0 is 11 and carry is 0
+time=147000 sum of a= 9 & b= 3 and carry 0 is 12 and carry is 0
+time=148000 sum of a= 9 & b= 4 and carry 0 is 13 and carry is 0
+time=149000 sum of a= 9 & b= 5 and carry 0 is 14 and carry is 0
+time=150000 sum of a= 9 & b= 6 and carry 0 is 15 and carry is 0
+time=151000 sum of a= 9 & b= 7 and carry 0 is  0 and carry is 1
+time=152000 sum of a= 9 & b= 8 and carry 0 is  1 and carry is 1
+time=153000 sum of a= 9 & b= 9 and carry 0 is  2 and carry is 1
+time=154000 sum of a= 9 & b=10 and carry 0 is  3 and carry is 1
+time=155000 sum of a= 9 & b=11 and carry 0 is  4 and carry is 1
+time=156000 sum of a= 9 & b=12 and carry 0 is  5 and carry is 1
+time=157000 sum of a= 9 & b=13 and carry 0 is  6 and carry is 1
+time=158000 sum of a= 9 & b=14 and carry 0 is  7 and carry is 1
+time=159000 sum of a= 9 & b=15 and carry 0 is  8 and carry is 1
+time=160000 sum of a=10 & b= 0 and carry 0 is 10 and carry is 0
+time=161000 sum of a=10 & b= 1 and carry 0 is 11 and carry is 0
+time=162000 sum of a=10 & b= 2 and carry 0 is 12 and carry is 0
+time=163000 sum of a=10 & b= 3 and carry 0 is 13 and carry is 0
+time=164000 sum of a=10 & b= 4 and carry 0 is 14 and carry is 0
+time=165000 sum of a=10 & b= 5 and carry 0 is 15 and carry is 0
+time=166000 sum of a=10 & b= 6 and carry 0 is  0 and carry is 1
+time=167000 sum of a=10 & b= 7 and carry 0 is  1 and carry is 1
+time=168000 sum of a=10 & b= 8 and carry 0 is  2 and carry is 1
+time=169000 sum of a=10 & b= 9 and carry 0 is  3 and carry is 1
+time=170000 sum of a=10 & b=10 and carry 0 is  4 and carry is 1
+time=171000 sum of a=10 & b=11 and carry 0 is  5 and carry is 1
+time=172000 sum of a=10 & b=12 and carry 0 is  6 and carry is 1
+time=173000 sum of a=10 & b=13 and carry 0 is  7 and carry is 1
+time=174000 sum of a=10 & b=14 and carry 0 is  8 and carry is 1
+time=175000 sum of a=10 & b=15 and carry 0 is  9 and carry is 1
+time=176000 sum of a=11 & b= 0 and carry 0 is 11 and carry is 0
+time=177000 sum of a=11 & b= 1 and carry 0 is 12 and carry is 0
+time=178000 sum of a=11 & b= 2 and carry 0 is 13 and carry is 0
+time=179000 sum of a=11 & b= 3 and carry 0 is 14 and carry is 0
+time=180000 sum of a=11 & b= 4 and carry 0 is 15 and carry is 0
+time=181000 sum of a=11 & b= 5 and carry 0 is  0 and carry is 1
+time=182000 sum of a=11 & b= 6 and carry 0 is  1 and carry is 1
+time=183000 sum of a=11 & b= 7 and carry 0 is  2 and carry is 1
+time=184000 sum of a=11 & b= 8 and carry 0 is  3 and carry is 1
+time=185000 sum of a=11 & b= 9 and carry 0 is  4 and carry is 1
+time=186000 sum of a=11 & b=10 and carry 0 is  5 and carry is 1
+time=187000 sum of a=11 & b=11 and carry 0 is  6 and carry is 1
+time=188000 sum of a=11 & b=12 and carry 0 is  7 and carry is 1
+time=189000 sum of a=11 & b=13 and carry 0 is  8 and carry is 1
+time=190000 sum of a=11 & b=14 and carry 0 is  9 and carry is 1
+time=191000 sum of a=11 & b=15 and carry 0 is 10 and carry is 1
+time=192000 sum of a=12 & b= 0 and carry 0 is 12 and carry is 0
+time=193000 sum of a=12 & b= 1 and carry 0 is 13 and carry is 0
+time=194000 sum of a=12 & b= 2 and carry 0 is 14 and carry is 0
+time=195000 sum of a=12 & b= 3 and carry 0 is 15 and carry is 0
+time=196000 sum of a=12 & b= 4 and carry 0 is  0 and carry is 1
+time=197000 sum of a=12 & b= 5 and carry 0 is  1 and carry is 1
+time=198000 sum of a=12 & b= 6 and carry 0 is  2 and carry is 1
+time=199000 sum of a=12 & b= 7 and carry 0 is  3 and carry is 1
+time=200000 sum of a=12 & b= 8 and carry 0 is  4 and carry is 1
+time=201000 sum of a=12 & b= 9 and carry 0 is  5 and carry is 1
+time=202000 sum of a=12 & b=10 and carry 0 is  6 and carry is 1
+time=203000 sum of a=12 & b=11 and carry 0 is  7 and carry is 1
+time=204000 sum of a=12 & b=12 and carry 0 is  8 and carry is 1
+time=205000 sum of a=12 & b=13 and carry 0 is  9 and carry is 1
+time=206000 sum of a=12 & b=14 and carry 0 is 10 and carry is 1
+time=207000 sum of a=12 & b=15 and carry 0 is 11 and carry is 1
+time=208000 sum of a=13 & b= 0 and carry 0 is 13 and carry is 0
+time=209000 sum of a=13 & b= 1 and carry 0 is 14 and carry is 0
+time=210000 sum of a=13 & b= 2 and carry 0 is 15 and carry is 0
+time=211000 sum of a=13 & b= 3 and carry 0 is  0 and carry is 1
+time=212000 sum of a=13 & b= 4 and carry 0 is  1 and carry is 1
+time=213000 sum of a=13 & b= 5 and carry 0 is  2 and carry is 1
+time=214000 sum of a=13 & b= 6 and carry 0 is  3 and carry is 1
+time=215000 sum of a=13 & b= 7 and carry 0 is  4 and carry is 1
+time=216000 sum of a=13 & b= 8 and carry 0 is  5 and carry is 1
+time=217000 sum of a=13 & b= 9 and carry 0 is  6 and carry is 1
+time=218000 sum of a=13 & b=10 and carry 0 is  7 and carry is 1
+time=219000 sum of a=13 & b=11 and carry 0 is  8 and carry is 1
+time=220000 sum of a=13 & b=12 and carry 0 is  9 and carry is 1
+time=221000 sum of a=13 & b=13 and carry 0 is 10 and carry is 1
+time=222000 sum of a=13 & b=14 and carry 0 is 11 and carry is 1
+time=223000 sum of a=13 & b=15 and carry 0 is 12 and carry is 1
+time=224000 sum of a=14 & b= 0 and carry 0 is 14 and carry is 0
+time=225000 sum of a=14 & b= 1 and carry 0 is 15 and carry is 0
+time=226000 sum of a=14 & b= 2 and carry 0 is  0 and carry is 1
+time=227000 sum of a=14 & b= 3 and carry 0 is  1 and carry is 1
+time=228000 sum of a=14 & b= 4 and carry 0 is  2 and carry is 1
+time=229000 sum of a=14 & b= 5 and carry 0 is  3 and carry is 1
+time=230000 sum of a=14 & b= 6 and carry 0 is  4 and carry is 1
+time=231000 sum of a=14 & b= 7 and carry 0 is  5 and carry is 1
+time=232000 sum of a=14 & b= 8 and carry 0 is  6 and carry is 1
+time=233000 sum of a=14 & b= 9 and carry 0 is  7 and carry is 1
+time=234000 sum of a=14 & b=10 and carry 0 is  8 and carry is 1
+time=235000 sum of a=14 & b=11 and carry 0 is  9 and carry is 1
+time=236000 sum of a=14 & b=12 and carry 0 is 10 and carry is 1
+time=237000 sum of a=14 & b=13 and carry 0 is 11 and carry is 1
+time=238000 sum of a=14 & b=14 and carry 0 is 12 and carry is 1
+time=239000 sum of a=14 & b=15 and carry 0 is 13 and carry is 1
+time=240000 sum of a=15 & b= 0 and carry 0 is 15 and carry is 0
+time=241000 sum of a=15 & b= 1 and carry 0 is  0 and carry is 1
+time=242000 sum of a=15 & b= 2 and carry 0 is  1 and carry is 1
+time=243000 sum of a=15 & b= 3 and carry 0 is  2 and carry is 1
+time=244000 sum of a=15 & b= 4 and carry 0 is  3 and carry is 1
+time=245000 sum of a=15 & b= 5 and carry 0 is  4 and carry is 1
+time=246000 sum of a=15 & b= 6 and carry 0 is  5 and carry is 1
+time=247000 sum of a=15 & b= 7 and carry 0 is  6 and carry is 1
+time=248000 sum of a=15 & b= 8 and carry 0 is  7 and carry is 1
+time=249000 sum of a=15 & b= 9 and carry 0 is  8 and carry is 1
+time=250000 sum of a=15 & b=10 and carry 0 is  9 and carry is 1
+time=251000 sum of a=15 & b=11 and carry 0 is 10 and carry is 1
+time=252000 sum of a=15 & b=12 and carry 0 is 11 and carry is 1
+time=253000 sum of a=15 & b=13 and carry 0 is 12 and carry is 1
+time=254000 sum of a=15 & b=14 and carry 0 is 13 and carry is 1
+time=255000 sum of a=15 & b=15 and carry 0 is 14 and carry is 1
+time=256000 sum of a= 0 & b= 0 and carry 1 is  0 and carry is 1
+time=257000 sum of a= 0 & b= 1 and carry 1 is 15 and carry is 0
+time=258000 sum of a= 0 & b= 2 and carry 1 is 14 and carry is 0
+time=259000 sum of a= 0 & b= 3 and carry 1 is 13 and carry is 0
+time=260000 sum of a= 0 & b= 4 and carry 1 is 12 and carry is 0
+time=261000 sum of a= 0 & b= 5 and carry 1 is 11 and carry is 0
+time=262000 sum of a= 0 & b= 6 and carry 1 is 10 and carry is 0
+time=263000 sum of a= 0 & b= 7 and carry 1 is  9 and carry is 0
+time=264000 sum of a= 0 & b= 8 and carry 1 is  8 and carry is 0
+time=265000 sum of a= 0 & b= 9 and carry 1 is  7 and carry is 0
+time=266000 sum of a= 0 & b=10 and carry 1 is  6 and carry is 0
+time=267000 sum of a= 0 & b=11 and carry 1 is  5 and carry is 0
+time=268000 sum of a= 0 & b=12 and carry 1 is  4 and carry is 0
+time=269000 sum of a= 0 & b=13 and carry 1 is  3 and carry is 0
+time=270000 sum of a= 0 & b=14 and carry 1 is  2 and carry is 0
+time=271000 sum of a= 0 & b=15 and carry 1 is  1 and carry is 0
+time=272000 sum of a= 1 & b= 0 and carry 1 is  1 and carry is 1
+time=273000 sum of a= 1 & b= 1 and carry 1 is  0 and carry is 1
+time=274000 sum of a= 1 & b= 2 and carry 1 is 15 and carry is 0
+time=275000 sum of a= 1 & b= 3 and carry 1 is 14 and carry is 0
+time=276000 sum of a= 1 & b= 4 and carry 1 is 13 and carry is 0
+time=277000 sum of a= 1 & b= 5 and carry 1 is 12 and carry is 0
+time=278000 sum of a= 1 & b= 6 and carry 1 is 11 and carry is 0
+time=279000 sum of a= 1 & b= 7 and carry 1 is 10 and carry is 0
+time=280000 sum of a= 1 & b= 8 and carry 1 is  9 and carry is 0
+time=281000 sum of a= 1 & b= 9 and carry 1 is  8 and carry is 0
+time=282000 sum of a= 1 & b=10 and carry 1 is  7 and carry is 0
+time=283000 sum of a= 1 & b=11 and carry 1 is  6 and carry is 0
+time=284000 sum of a= 1 & b=12 and carry 1 is  5 and carry is 0
+time=285000 sum of a= 1 & b=13 and carry 1 is  4 and carry is 0
+time=286000 sum of a= 1 & b=14 and carry 1 is  3 and carry is 0
+time=287000 sum of a= 1 & b=15 and carry 1 is  2 and carry is 0
+time=288000 sum of a= 2 & b= 0 and carry 1 is  2 and carry is 1
+time=289000 sum of a= 2 & b= 1 and carry 1 is  1 and carry is 1
+time=290000 sum of a= 2 & b= 2 and carry 1 is  0 and carry is 1
+time=291000 sum of a= 2 & b= 3 and carry 1 is 15 and carry is 0
+time=292000 sum of a= 2 & b= 4 and carry 1 is 14 and carry is 0
+time=293000 sum of a= 2 & b= 5 and carry 1 is 13 and carry is 0
+time=294000 sum of a= 2 & b= 6 and carry 1 is 12 and carry is 0
+time=295000 sum of a= 2 & b= 7 and carry 1 is 11 and carry is 0
+time=296000 sum of a= 2 & b= 8 and carry 1 is 10 and carry is 0
+time=297000 sum of a= 2 & b= 9 and carry 1 is  9 and carry is 0
+time=298000 sum of a= 2 & b=10 and carry 1 is  8 and carry is 0
+time=299000 sum of a= 2 & b=11 and carry 1 is  7 and carry is 0
+time=300000 sum of a= 2 & b=12 and carry 1 is  6 and carry is 0
+time=301000 sum of a= 2 & b=13 and carry 1 is  5 and carry is 0
+time=302000 sum of a= 2 & b=14 and carry 1 is  4 and carry is 0
+time=303000 sum of a= 2 & b=15 and carry 1 is  3 and carry is 0
+time=304000 sum of a= 3 & b= 0 and carry 1 is  3 and carry is 1
+time=305000 sum of a= 3 & b= 1 and carry 1 is  2 and carry is 1
+time=306000 sum of a= 3 & b= 2 and carry 1 is  1 and carry is 1
+time=307000 sum of a= 3 & b= 3 and carry 1 is  0 and carry is 1
+time=308000 sum of a= 3 & b= 4 and carry 1 is 15 and carry is 0
+time=309000 sum of a= 3 & b= 5 and carry 1 is 14 and carry is 0
+time=310000 sum of a= 3 & b= 6 and carry 1 is 13 and carry is 0
+time=311000 sum of a= 3 & b= 7 and carry 1 is 12 and carry is 0
+time=312000 sum of a= 3 & b= 8 and carry 1 is 11 and carry is 0
+time=313000 sum of a= 3 & b= 9 and carry 1 is 10 and carry is 0
+time=314000 sum of a= 3 & b=10 and carry 1 is  9 and carry is 0
+time=315000 sum of a= 3 & b=11 and carry 1 is  8 and carry is 0
+time=316000 sum of a= 3 & b=12 and carry 1 is  7 and carry is 0
+time=317000 sum of a= 3 & b=13 and carry 1 is  6 and carry is 0
+time=318000 sum of a= 3 & b=14 and carry 1 is  5 and carry is 0
+time=319000 sum of a= 3 & b=15 and carry 1 is  4 and carry is 0
+time=320000 sum of a= 4 & b= 0 and carry 1 is  4 and carry is 1
+time=321000 sum of a= 4 & b= 1 and carry 1 is  3 and carry is 1
+time=322000 sum of a= 4 & b= 2 and carry 1 is  2 and carry is 1
+time=323000 sum of a= 4 & b= 3 and carry 1 is  1 and carry is 1
+time=324000 sum of a= 4 & b= 4 and carry 1 is  0 and carry is 1
+time=325000 sum of a= 4 & b= 5 and carry 1 is 15 and carry is 0
+time=326000 sum of a= 4 & b= 6 and carry 1 is 14 and carry is 0
+time=327000 sum of a= 4 & b= 7 and carry 1 is 13 and carry is 0
+time=328000 sum of a= 4 & b= 8 and carry 1 is 12 and carry is 0
+time=329000 sum of a= 4 & b= 9 and carry 1 is 11 and carry is 0
+time=330000 sum of a= 4 & b=10 and carry 1 is 10 and carry is 0
+time=331000 sum of a= 4 & b=11 and carry 1 is  9 and carry is 0
+time=332000 sum of a= 4 & b=12 and carry 1 is  8 and carry is 0
+time=333000 sum of a= 4 & b=13 and carry 1 is  7 and carry is 0
+time=334000 sum of a= 4 & b=14 and carry 1 is  6 and carry is 0
+time=335000 sum of a= 4 & b=15 and carry 1 is  5 and carry is 0
+time=336000 sum of a= 5 & b= 0 and carry 1 is  5 and carry is 1
+time=337000 sum of a= 5 & b= 1 and carry 1 is  4 and carry is 1
+time=338000 sum of a= 5 & b= 2 and carry 1 is  3 and carry is 1
+time=339000 sum of a= 5 & b= 3 and carry 1 is  2 and carry is 1
+time=340000 sum of a= 5 & b= 4 and carry 1 is  1 and carry is 1
+time=341000 sum of a= 5 & b= 5 and carry 1 is  0 and carry is 1
+time=342000 sum of a= 5 & b= 6 and carry 1 is 15 and carry is 0
+time=343000 sum of a= 5 & b= 7 and carry 1 is 14 and carry is 0
+time=344000 sum of a= 5 & b= 8 and carry 1 is 13 and carry is 0
+time=345000 sum of a= 5 & b= 9 and carry 1 is 12 and carry is 0
+time=346000 sum of a= 5 & b=10 and carry 1 is 11 and carry is 0
+time=347000 sum of a= 5 & b=11 and carry 1 is 10 and carry is 0
+time=348000 sum of a= 5 & b=12 and carry 1 is  9 and carry is 0
+time=349000 sum of a= 5 & b=13 and carry 1 is  8 and carry is 0
+time=350000 sum of a= 5 & b=14 and carry 1 is  7 and carry is 0
+time=351000 sum of a= 5 & b=15 and carry 1 is  6 and carry is 0
+time=352000 sum of a= 6 & b= 0 and carry 1 is  6 and carry is 1
+time=353000 sum of a= 6 & b= 1 and carry 1 is  5 and carry is 1
+time=354000 sum of a= 6 & b= 2 and carry 1 is  4 and carry is 1
+time=355000 sum of a= 6 & b= 3 and carry 1 is  3 and carry is 1
+time=356000 sum of a= 6 & b= 4 and carry 1 is  2 and carry is 1
+time=357000 sum of a= 6 & b= 5 and carry 1 is  1 and carry is 1
+time=358000 sum of a= 6 & b= 6 and carry 1 is  0 and carry is 1
+time=359000 sum of a= 6 & b= 7 and carry 1 is 15 and carry is 0
+time=360000 sum of a= 6 & b= 8 and carry 1 is 14 and carry is 0
+time=361000 sum of a= 6 & b= 9 and carry 1 is 13 and carry is 0
+time=362000 sum of a= 6 & b=10 and carry 1 is 12 and carry is 0
+time=363000 sum of a= 6 & b=11 and carry 1 is 11 and carry is 0
+time=364000 sum of a= 6 & b=12 and carry 1 is 10 and carry is 0
+time=365000 sum of a= 6 & b=13 and carry 1 is  9 and carry is 0
+time=366000 sum of a= 6 & b=14 and carry 1 is  8 and carry is 0
+time=367000 sum of a= 6 & b=15 and carry 1 is  7 and carry is 0
+time=368000 sum of a= 7 & b= 0 and carry 1 is  7 and carry is 1
+time=369000 sum of a= 7 & b= 1 and carry 1 is  6 and carry is 1
+time=370000 sum of a= 7 & b= 2 and carry 1 is  5 and carry is 1
+time=371000 sum of a= 7 & b= 3 and carry 1 is  4 and carry is 1
+time=372000 sum of a= 7 & b= 4 and carry 1 is  3 and carry is 1
+time=373000 sum of a= 7 & b= 5 and carry 1 is  2 and carry is 1
+time=374000 sum of a= 7 & b= 6 and carry 1 is  1 and carry is 1
+time=375000 sum of a= 7 & b= 7 and carry 1 is  0 and carry is 1
+time=376000 sum of a= 7 & b= 8 and carry 1 is 15 and carry is 0
+time=377000 sum of a= 7 & b= 9 and carry 1 is 14 and carry is 0
+time=378000 sum of a= 7 & b=10 and carry 1 is 13 and carry is 0
+time=379000 sum of a= 7 & b=11 and carry 1 is 12 and carry is 0
+time=380000 sum of a= 7 & b=12 and carry 1 is 11 and carry is 0
+time=381000 sum of a= 7 & b=13 and carry 1 is 10 and carry is 0
+time=382000 sum of a= 7 & b=14 and carry 1 is  9 and carry is 0
+time=383000 sum of a= 7 & b=15 and carry 1 is  8 and carry is 0
+time=384000 sum of a= 8 & b= 0 and carry 1 is  8 and carry is 1
+time=385000 sum of a= 8 & b= 1 and carry 1 is  7 and carry is 1
+time=386000 sum of a= 8 & b= 2 and carry 1 is  6 and carry is 1
+time=387000 sum of a= 8 & b= 3 and carry 1 is  5 and carry is 1
+time=388000 sum of a= 8 & b= 4 and carry 1 is  4 and carry is 1
+time=389000 sum of a= 8 & b= 5 and carry 1 is  3 and carry is 1
+time=390000 sum of a= 8 & b= 6 and carry 1 is  2 and carry is 1
+time=391000 sum of a= 8 & b= 7 and carry 1 is  1 and carry is 1
+time=392000 sum of a= 8 & b= 8 and carry 1 is  0 and carry is 1
+time=393000 sum of a= 8 & b= 9 and carry 1 is 15 and carry is 0
+time=394000 sum of a= 8 & b=10 and carry 1 is 14 and carry is 0
+time=395000 sum of a= 8 & b=11 and carry 1 is 13 and carry is 0
+time=396000 sum of a= 8 & b=12 and carry 1 is 12 and carry is 0
+time=397000 sum of a= 8 & b=13 and carry 1 is 11 and carry is 0
+time=398000 sum of a= 8 & b=14 and carry 1 is 10 and carry is 0
+time=399000 sum of a= 8 & b=15 and carry 1 is  9 and carry is 0
+time=400000 sum of a= 9 & b= 0 and carry 1 is  9 and carry is 1
+time=401000 sum of a= 9 & b= 1 and carry 1 is  8 and carry is 1
+time=402000 sum of a= 9 & b= 2 and carry 1 is  7 and carry is 1
+time=403000 sum of a= 9 & b= 3 and carry 1 is  6 and carry is 1
+time=404000 sum of a= 9 & b= 4 and carry 1 is  5 and carry is 1
+time=405000 sum of a= 9 & b= 5 and carry 1 is  4 and carry is 1
+time=406000 sum of a= 9 & b= 6 and carry 1 is  3 and carry is 1
+time=407000 sum of a= 9 & b= 7 and carry 1 is  2 and carry is 1
+time=408000 sum of a= 9 & b= 8 and carry 1 is  1 and carry is 1
+time=409000 sum of a= 9 & b= 9 and carry 1 is  0 and carry is 1
+time=410000 sum of a= 9 & b=10 and carry 1 is 15 and carry is 0
+time=411000 sum of a= 9 & b=11 and carry 1 is 14 and carry is 0
+time=412000 sum of a= 9 & b=12 and carry 1 is 13 and carry is 0
+time=413000 sum of a= 9 & b=13 and carry 1 is 12 and carry is 0
+time=414000 sum of a= 9 & b=14 and carry 1 is 11 and carry is 0
+time=415000 sum of a= 9 & b=15 and carry 1 is 10 and carry is 0
+time=416000 sum of a=10 & b= 0 and carry 1 is 10 and carry is 1
+time=417000 sum of a=10 & b= 1 and carry 1 is  9 and carry is 1
+time=418000 sum of a=10 & b= 2 and carry 1 is  8 and carry is 1
+time=419000 sum of a=10 & b= 3 and carry 1 is  7 and carry is 1
+time=420000 sum of a=10 & b= 4 and carry 1 is  6 and carry is 1
+time=421000 sum of a=10 & b= 5 and carry 1 is  5 and carry is 1
+time=422000 sum of a=10 & b= 6 and carry 1 is  4 and carry is 1
+time=423000 sum of a=10 & b= 7 and carry 1 is  3 and carry is 1
+time=424000 sum of a=10 & b= 8 and carry 1 is  2 and carry is 1
+time=425000 sum of a=10 & b= 9 and carry 1 is  1 and carry is 1
+time=426000 sum of a=10 & b=10 and carry 1 is  0 and carry is 1
+time=427000 sum of a=10 & b=11 and carry 1 is 15 and carry is 0
+time=428000 sum of a=10 & b=12 and carry 1 is 14 and carry is 0
+time=429000 sum of a=10 & b=13 and carry 1 is 13 and carry is 0
+time=430000 sum of a=10 & b=14 and carry 1 is 12 and carry is 0
+time=431000 sum of a=10 & b=15 and carry 1 is 11 and carry is 0
+time=432000 sum of a=11 & b= 0 and carry 1 is 11 and carry is 1
+time=433000 sum of a=11 & b= 1 and carry 1 is 10 and carry is 1
+time=434000 sum of a=11 & b= 2 and carry 1 is  9 and carry is 1
+time=435000 sum of a=11 & b= 3 and carry 1 is  8 and carry is 1
+time=436000 sum of a=11 & b= 4 and carry 1 is  7 and carry is 1
+time=437000 sum of a=11 & b= 5 and carry 1 is  6 and carry is 1
+time=438000 sum of a=11 & b= 6 and carry 1 is  5 and carry is 1
+time=439000 sum of a=11 & b= 7 and carry 1 is  4 and carry is 1
+time=440000 sum of a=11 & b= 8 and carry 1 is  3 and carry is 1
+time=441000 sum of a=11 & b= 9 and carry 1 is  2 and carry is 1
+time=442000 sum of a=11 & b=10 and carry 1 is  1 and carry is 1
+time=443000 sum of a=11 & b=11 and carry 1 is  0 and carry is 1
+time=444000 sum of a=11 & b=12 and carry 1 is 15 and carry is 0
+time=445000 sum of a=11 & b=13 and carry 1 is 14 and carry is 0
+time=446000 sum of a=11 & b=14 and carry 1 is 13 and carry is 0
+time=447000 sum of a=11 & b=15 and carry 1 is 12 and carry is 0
+time=448000 sum of a=12 & b= 0 and carry 1 is 12 and carry is 1
+time=449000 sum of a=12 & b= 1 and carry 1 is 11 and carry is 1
+time=450000 sum of a=12 & b= 2 and carry 1 is 10 and carry is 1
+time=451000 sum of a=12 & b= 3 and carry 1 is  9 and carry is 1
+time=452000 sum of a=12 & b= 4 and carry 1 is  8 and carry is 1
+time=453000 sum of a=12 & b= 5 and carry 1 is  7 and carry is 1
+time=454000 sum of a=12 & b= 6 and carry 1 is  6 and carry is 1
+time=455000 sum of a=12 & b= 7 and carry 1 is  5 and carry is 1
+time=456000 sum of a=12 & b= 8 and carry 1 is  4 and carry is 1
+time=457000 sum of a=12 & b= 9 and carry 1 is  3 and carry is 1
+time=458000 sum of a=12 & b=10 and carry 1 is  2 and carry is 1
+time=459000 sum of a=12 & b=11 and carry 1 is  1 and carry is 1
+time=460000 sum of a=12 & b=12 and carry 1 is  0 and carry is 1
+time=461000 sum of a=12 & b=13 and carry 1 is 15 and carry is 0
+time=462000 sum of a=12 & b=14 and carry 1 is 14 and carry is 0
+time=463000 sum of a=12 & b=15 and carry 1 is 13 and carry is 0
+time=464000 sum of a=13 & b= 0 and carry 1 is 13 and carry is 1
+time=465000 sum of a=13 & b= 1 and carry 1 is 12 and carry is 1
+time=466000 sum of a=13 & b= 2 and carry 1 is 11 and carry is 1
+time=467000 sum of a=13 & b= 3 and carry 1 is 10 and carry is 1
+time=468000 sum of a=13 & b= 4 and carry 1 is  9 and carry is 1
+time=469000 sum of a=13 & b= 5 and carry 1 is  8 and carry is 1
+time=470000 sum of a=13 & b= 6 and carry 1 is  7 and carry is 1
+time=471000 sum of a=13 & b= 7 and carry 1 is  6 and carry is 1
+time=472000 sum of a=13 & b= 8 and carry 1 is  5 and carry is 1
+time=473000 sum of a=13 & b= 9 and carry 1 is  4 and carry is 1
+time=474000 sum of a=13 & b=10 and carry 1 is  3 and carry is 1
+time=475000 sum of a=13 & b=11 and carry 1 is  2 and carry is 1
+time=476000 sum of a=13 & b=12 and carry 1 is  1 and carry is 1
+time=477000 sum of a=13 & b=13 and carry 1 is  0 and carry is 1
+time=478000 sum of a=13 & b=14 and carry 1 is 15 and carry is 0
+time=479000 sum of a=13 & b=15 and carry 1 is 14 and carry is 0
+time=480000 sum of a=14 & b= 0 and carry 1 is 14 and carry is 1
+time=481000 sum of a=14 & b= 1 and carry 1 is 13 and carry is 1
+time=482000 sum of a=14 & b= 2 and carry 1 is 12 and carry is 1
+time=483000 sum of a=14 & b= 3 and carry 1 is 11 and carry is 1
+time=484000 sum of a=14 & b= 4 and carry 1 is 10 and carry is 1
+time=485000 sum of a=14 & b= 5 and carry 1 is  9 and carry is 1
+time=486000 sum of a=14 & b= 6 and carry 1 is  8 and carry is 1
+time=487000 sum of a=14 & b= 7 and carry 1 is  7 and carry is 1
+time=488000 sum of a=14 & b= 8 and carry 1 is  6 and carry is 1
+time=489000 sum of a=14 & b= 9 and carry 1 is  5 and carry is 1
+time=490000 sum of a=14 & b=10 and carry 1 is  4 and carry is 1
+time=491000 sum of a=14 & b=11 and carry 1 is  3 and carry is 1
+time=492000 sum of a=14 & b=12 and carry 1 is  2 and carry is 1
+time=493000 sum of a=14 & b=13 and carry 1 is  1 and carry is 1
+time=494000 sum of a=14 & b=14 and carry 1 is  0 and carry is 1
+time=495000 sum of a=14 & b=15 and carry 1 is 15 and carry is 0
+time=496000 sum of a=15 & b= 0 and carry 1 is 15 and carry is 1
+time=497000 sum of a=15 & b= 1 and carry 1 is 14 and carry is 1
+time=498000 sum of a=15 & b= 2 and carry 1 is 13 and carry is 1
+time=499000 sum of a=15 & b= 3 and carry 1 is 12 and carry is 1
+time=500000 sum of a=15 & b= 4 and carry 1 is 11 and carry is 1
+time=501000 sum of a=15 & b= 5 and carry 1 is 10 and carry is 1
+time=502000 sum of a=15 & b= 6 and carry 1 is  9 and carry is 1
+time=503000 sum of a=15 & b= 7 and carry 1 is  8 and carry is 1
+time=504000 sum of a=15 & b= 8 and carry 1 is  7 and carry is 1
+time=505000 sum of a=15 & b= 9 and carry 1 is  6 and carry is 1
+time=506000 sum of a=15 & b=10 and carry 1 is  5 and carry is 1
+time=507000 sum of a=15 & b=11 and carry 1 is  4 and carry is 1
+time=508000 sum of a=15 & b=12 and carry 1 is  3 and carry is 1
+time=509000 sum of a=15 & b=13 and carry 1 is  2 and carry is 1
+time=510000 sum of a=15 & b=14 and carry 1 is  1 and carry is 1
+time=511000 sum of a=15 & b=15 and carry 1 is  0 and carry is 1
+$finish called at time : 512 ns : File "C:/Users/charan Holla/VIVADO/project_2/project_2.srcs/sim_1/new/four_bit_add_sub_tb.v" Line 42

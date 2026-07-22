@@ -1,0 +1,104 @@
+Time resolution is 1 ps
+clk,rst,count01 x
+clk,rst,count11 0
+clk,rst,count00 0
+clk,rst,count10 1
+clk,rst,count00 1
+clk,rst,count10 2
+clk,rst,count00 2
+clk,rst,count10 3
+clk,rst,count00 3
+clk,rst,count10 4
+clk,rst,count00 4
+clk,rst,count10 5
+clk,rst,count00 5
+clk,rst,count10 6
+clk,rst,count00 6
+clk,rst,count10 7
+clk,rst,count00 7
+clk,rst,count10 8
+clk,rst,count00 8
+clk,rst,count10 9
+clk,rst,count00 9
+clk,rst,count1010
+clk,rst,count0010
+clk,rst,count1011
+clk,rst,count0011
+clk,rst,count1012
+clk,rst,count0012
+clk,rst,count1013
+clk,rst,count0013
+clk,rst,count1014
+clk,rst,count0014
+clk,rst,count1015
+clk,rst,count0015
+clk,rst,count10 0
+clk,rst,count00 0
+clk,rst,count10 1
+clk,rst,count00 1
+clk,rst,count10 2
+clk,rst,count00 2
+clk,rst,count10 3
+clk,rst,count00 3
+clk,rst,count10 4
+clk,rst,count00 4
+clk,rst,count10 5
+clk,rst,count00 5
+clk,rst,count10 6
+clk,rst,count00 6
+clk,rst,count10 7
+clk,rst,count00 7
+clk,rst,count10 8
+clk,rst,count00 8
+clk,rst,count10 9
+clk,rst,count00 9
+clk,rst,count1010
+clk,rst,count0010
+clk,rst,count1011
+clk,rst,count0011
+clk,rst,count1012
+clk,rst,count0012
+clk,rst,count1013
+clk,rst,count0013
+clk,rst,count1014
+clk,rst,count0014
+clk,rst,count1015
+clk,rst,count0015
+clk,rst,count10 0
+clk,rst,count00 0
+clk,rst,count10 1
+clk,rst,count00 1
+clk,rst,count10 2
+clk,rst,count00 2
+clk,rst,count10 3
+clk,rst,count00 3
+clk,rst,count10 4
+clk,rst,count00 4
+clk,rst,count10 5
+clk,rst,count00 5
+clk,rst,count10 6
+clk,rst,count00 6
+clk,rst,count10 7
+clk,rst,count00 7
+clk,rst,count10 8
+clk,rst,count00 8
+clk,rst,count10 9
+clk,rst,count00 9
+clk,rst,count1010
+clk,rst,count0010
+clk,rst,count1011
+clk,rst,count0011
+clk,rst,count1012
+clk,rst,count0012
+clk,rst,count1013
+clk,rst,count0013
+clk,rst,count1014
+clk,rst,count0014
+clk,rst,count1015
+clk,rst,count0015
+clk,rst,count10 0
+clk,rst,count00 0
+clk,rst,count10 1
+clk,rst,count00 1
+clk,rst,count10 2
+$finish called at time : 510 ns : File "C:/Users/charan Holla/VIVADO/ASHYNCRONOUS COUNTER/ASHYNCRONOUS COUNTER.srcs/sim_1/new/counter_tb.v" Line 33

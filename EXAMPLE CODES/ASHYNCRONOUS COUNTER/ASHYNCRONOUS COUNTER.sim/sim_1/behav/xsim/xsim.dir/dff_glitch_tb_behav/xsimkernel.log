@@ -1,0 +1,7 @@
+Running: xsim.dir/dff_glitch_tb_behav/xsimk.exe -simmode gui -wdb dff_glitch_tb_behav.wdb -simrunnum 0 -socket 64540
+Design successfully loaded
+Design Loading Memory Usage: 11024 KB (Peak: 11024 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 12044 KB (Peak: 12044 KB)
+Simulation CPU Usage: 155 ms
